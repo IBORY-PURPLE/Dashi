@@ -1,0 +1,15 @@
+# Tooling / browse artifacts (gstack)
+.gstack/
+**/.gstack/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log

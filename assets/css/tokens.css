@@ -1,0 +1,80 @@
+/* ============================================================
+   다시(Dasi) — Design Tokens
+   리서치 종합 브리프 1:1 매핑. 역할 분리는 주석의 규칙을 엄수.
+   ============================================================ */
+:root {
+  /* ── Color ─────────────────────────────────────────────── */
+  --c-bg:            #FBF9F4; /* base off-white (page) */
+  --c-surface:       #FFFFFF; /* cards / inputs */
+  --c-cream:         #F4EFE6; /* callouts / quote bg */
+  --c-navy:          #2B3A4A; /* headlines / dark sections */
+  --c-navy-soft:     #35475A; /* dark section internal layer */
+  --c-text:          #45525E; /* body */
+  --c-caption:       #7E8893; /* captions / labels / meta */
+  --c-placeholder:   #AEB4BB; /* input placeholder only */
+  --c-hairline:      #E8E2D6; /* 1px dividers / borders */
+  --c-hairline-dark: rgba(244,239,230,.14); /* hairline on navy */
+
+  /* 인터랙션 전용 (틸) — CTA / link / focus / active ONLY */
+  --c-primary:       #3D7A6B;
+  --c-primary-press: #336A5D;
+  --c-primary-tint:  #E8F1ED;
+
+  /* 내러티브 전용 (앰버) — 모래 / 코인 / 정시복귀 하이라이트 ONLY */
+  --c-amber:         #D68A2E;
+  --c-amber-deep:    #B06F1F;
+  --c-amber-tint:    #F7EBD7;
+
+  /* text-on-dark */
+  --c-on-dark:       #F4EFE6;
+  --c-on-dark-soft:  #B9C2CC;
+
+  /* ── Typography ───────────────────────────────────────── */
+  --font-sans: 'Pretendard Variable', Pretendard, -apple-system,
+               BlinkMacSystemFont, system-ui, 'Apple SD Gothic Neo',
+               'Noto Sans KR', sans-serif;
+  --fw-regular: 400;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  --fs-display:  clamp(40px, 6vw, 72px);
+  --fs-h1:       clamp(28px, 4.2vw, 40px);
+  --fs-h2:       clamp(22px, 2.6vw, 28px);
+  --fs-subtitle: clamp(18px, 2vw, 21px);
+  --fs-body-l:   18px;
+  --fs-body:     16px;
+  --fs-caption:  13px;
+
+  --lh-tight: 1.08;
+  --lh-snug:  1.22;
+  --lh-base:  1.7;
+  --ls-tight: -0.02em;
+
+  /* ── Spacing (8pt) ────────────────────────────────────── */
+  --s-1:4px;  --s-2:8px;   --s-3:12px; --s-4:16px; --s-5:20px;
+  --s-6:24px; --s-8:32px;  --s-10:40px; --s-12:48px;
+  --s-16:64px; --s-20:80px; --s-24:96px; --s-32:128px;
+
+  /* ── Radius ───────────────────────────────────────────── */
+  --r-badge:4px; --r-sm:8px; --r-card:12px; --r-feature:16px;
+  --r-plate:22px; --r-pill:9999px;
+
+  /* ── Shadow (single-layer · pure black · low opacity) ──── */
+  --sh-1: 0 1px 3px rgba(0,0,0,.06);
+  --sh-2: 0 2px 8px rgba(0,0,0,.08);
+  --sh-3: 0 4px 12px rgba(0,0,0,.12);
+  --sh-4: 0 8px 24px rgba(0,0,0,.16);
+
+  /* ── Motion ───────────────────────────────────────────── */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in:  cubic-bezier(0.4, 0, 1, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1); /* coin / success only */
+  --d-micro:  180ms;
+  --d-reveal: 440ms;
+
+  /* ── Layout ───────────────────────────────────────────── */
+  --container: 1120px;
+  --container-narrow: 760px;
+  --gutter: clamp(20px, 5vw, 56px);
+  --nav-h: 64px;
+}

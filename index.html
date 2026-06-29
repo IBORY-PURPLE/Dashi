@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>다시(Dasi) — 쉬는 시간을 관리해 집중을 되돌리는 에듀테크 스타트업</title>
+  <meta name="description" content="공부 시간이 아니라 '쉬는 시간'을 관리해, 한번 흐트러진 집중을 빠르게 되돌리는 버티컬 앱 다시(Dasi). 휴식과 복귀 사이의 간극을 메우는 팀 theOne의 이야기. 모래시계로 보이게, 제때 복귀하면 코인으로." />
+  <meta name="theme-color" content="#FBF9F4" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="다시(Dasi) — 쉬는 시간을 관리해 집중을 되돌리는 앱" />
+  <meta property="og:description" content="공부축이 아니라 휴식축으로. 휴식과 복귀 사이의 간극을 메우는 에듀테크 스타트업, 팀 theOne의 이야기." />
+  <meta property="og:image" content="assets/img/og.png" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Fonts: Pretendard (dynamic subset) -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/layout.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/sections.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#hero">본문으로 건너뛰기</a>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <!-- ════════════════ NAV ════════════════ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a class="wordmark" href="#top" aria-label="다시 홈">다시<span>Dasi</span></a>
+      <nav class="nav__links" aria-label="섹션 바로가기">
+        <a href="#problem" data-scroll>문제</a>
+        <a href="#hourglass" data-scroll>제품</a>
+        <a href="#journey" data-scroll>여정</a>
+      </nav>
+      <div class="nav__right">
+        <button class="btn btn--primary" data-scroll-cta>소식 받기</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ════════════════ HERO ════════════════ -->
+    <section class="hero section" id="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow reveal">에듀테크 스타트업 · 다시(Dasi)</p>
+          <h1 class="hero__title reveal" id="hero-title">쉬는 시간을 관리하면,<br />집중은 <em>다시</em> 돌아와요.</h1>
+          <p class="hero__sub reveal">공부 시간이 아니라 ‘쉬는 시간’을 관리해, 한번 흐트러진 집중을 빠르게 되돌리는 버티컬 앱. 팀 theOne이 만들어요.</p>
+
+          <div class="hero__form reveal">
+            <!-- SIGNUP (hero) -->
+            <div class="signup-wrap" data-signup-wrap>
+              <form class="signup" data-signup data-source="hero" novalidate>
+                <div class="signup__row">
+                  <input class="signup__input" type="email" name="email" inputmode="email"
+                         autocomplete="email" placeholder="이메일 주소" required aria-label="이메일 주소" />
+                  <input class="signup__hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+                  <button class="btn btn--primary signup__submit" type="submit">
+                    <span class="btn__label">소식 받기</span>
+                    <span class="btn__spinner" aria-hidden="true"></span>
+                  </button>
+                </div>
+                <div class="signup__consents">
+                  <label class="check">
+                    <input type="checkbox" name="consentRequired" required />
+                    <span><strong>[필수]</strong> 개인정보 수집·이용에 동의합니다</span>
+                  </label>
+                  <details class="consent-detail">
+                    <summary>수집 항목 자세히 보기</summary>
+                    <p>수집 항목: 이메일 주소 · 목적: 다시(Dasi) 출시·업데이트 소식 안내 · 보유·이용 기간: 정식 출시 후 6개월까지(또는 동의 철회 시 지체 없이 파기). 동의를 거부하실 수 있으며, 거부 시 소식을 받으실 수 없습니다.</p>
+                  </details>
+                  <label class="check">
+                    <input type="checkbox" name="consentMarketing" />
+                    <span><strong>[선택]</strong> 이벤트·베타 모집 등 마케팅 정보도 받을게요</span>
+                  </label>
+                </div>
+                <p class="signup__reassure">출시되면 가장 먼저 알려드릴게요. 스팸은 보내지 않아요.</p>
+                <p class="signup__status" role="status" aria-live="polite"></p>
+              </form>
+              <div class="signup-success" role="status">
+                <div class="signup-success__check" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                </div>
+                <p class="signup-success__title">고마워요!</p>
+                <p class="signup-success__desc">다시의 소식을 theOne이 가장 먼저 전해드릴게요.</p>
+                <button class="btn btn--ghost" type="button" data-share>친구에게 알려주기</button>
+              </div>
+            </div>
+          </div>
+
+          <p class="trust reveal" data-counter>
+            <span class="trust__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="trust__text">다시의 소식을 받아보세요</span>
+          </p>
+        </div>
+
+        <!-- Hero artwork (팀 theOne 제작) -->
+        <div class="hero__art reveal">
+          <figure class="hero__plate">
+            <picture>
+              <source srcset="assets/img/hero.webp" type="image/webp" />
+              <img src="assets/img/hero-1000.png" width="1000" height="1000"
+                   alt="모래시계 속 휴대폰에서 쉬는시간이 모래처럼 빠지는 다시(Dasi) 브랜드 일러스트 — Watch your break drain"
+                   fetchpriority="high" decoding="async" />
+            </picture>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════ PROBLEM ════════════════ -->
+    <section class="problem section" id="problem" aria-labelledby="problem-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">왜 집중은 자꾸 무너질까</p>
+          <h2 class="section__title" id="problem-title">문제는 ‘공부하는 순간’이<br />아니었어요.</h2>
+          <p class="section__lead">외부 자극(숏폼·유튜브)은 갈수록 강해지는데, 중·고등학생의 자기통제 기능(전두엽)은 아직 미성숙해요. ‘의지력으로 버텨라’가 성립하지 않죠. 그런데 집중이 진짜로 무너지는 지점은 따로 있었어요.</p>
+        </div>
+
+        <div class="loop reveal" role="img" aria-label="자기혐오 루프: 쉬는 시간 초과에서 휴식·복귀 간극, 집중 회복 실패, 자기혐오, 더 큰 진입 장벽으로 이어지는 악순환">
+          <span class="loop__node">쉬는 시간 초과</span>
+          <span class="loop__arrow" aria-hidden="true">→</span>
+          <span class="loop__node is-cut">휴식 → 복귀 간극</span>
+          <span class="loop__arrow" aria-hidden="true">→</span>
+          <span class="loop__node">집중 회복 실패</span>
+          <span class="loop__arrow" aria-hidden="true">→</span>
+          <span class="loop__node is-self">“왜 이것도 못하지”</span>
+          <span class="loop__arrow" aria-hidden="true">→</span>
+          <span class="loop__node">다음 집중까지 더 큰 장벽</span>
+          <span class="loop__arrow" aria-hidden="true">↻</span>
+        </div>
+        <p class="loop__cut-note reveal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9 9 0 0 0-7 3.3"/><path d="M3 4v4h4"/></svg>
+          다시는 자기혐오로 가기 전에, ‘복귀 간극’에서 사람을 다시 책상으로 데려와요.
+        </p>
+
+        <div class="callout reveal">
+          <span class="callout__mark" aria-hidden="true">“</span>
+          <p>집중 손실의 근본 원인은 <em>휴식과 복귀 사이의 간극</em>이에요. 이 간극이 길고, 통제하기 어렵죠.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════ HOURGLASS (signature) ════════════════ -->
+    <section class="hourglass section--dark" id="hourglass" aria-labelledby="hg-title">
+      <div class="container hourglass__grid">
+        <div class="hourglass__copy">
+          <p class="eyebrow">솔루션 · 쉬는시간 모래시계</p>
+          <h2 class="hourglass__title" id="hg-title">안 보이던 쉬는시간을,<br /><b>보이게.</b></h2>
+          <p class="hourglass__lead">5분이 50분이 되는 건, 쉬는 시간이 머릿속에서만 흐르기 때문이에요. 다시는 그 시간을 눈앞에 꺼내 놓아요. 막지 않아요. 그냥, 보이게 해요.</p>
+          <div class="hourglass__timer" aria-hidden="true">
+            <span class="label">남은 쉬는시간</span>
+            <span class="hourglass__time tnum" data-hg-time>10:00</span>
+          </div>
+          <div class="hourglass__return" data-hg-return>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9 9 0 0 0-7 3.3"/><path d="M3 4v4h4"/></svg>
+            <span>이제 돌아갈 시간이에요 — 천천히 와요</span>
+          </div>
+        </div>
+
+        <div class="hourglass__visual" aria-hidden="true">
+          <svg class="hg" viewBox="0 0 220 360" data-hg-svg>
+            <defs>
+              <clipPath id="hg-top"><polygon points="38,44 182,44 110,180"/></clipPath>
+              <clipPath id="hg-bot"><polygon points="110,180 182,316 38,316"/></clipPath>
+            </defs>
+            <polygon class="hg__glass-fill" points="38,44 182,44 110,180"/>
+            <polygon class="hg__glass-fill" points="110,180 182,316 38,316"/>
+            <rect class="hg__cap" x="26" y="30" width="168" height="12" rx="6"/>
+            <rect class="hg__cap" x="26" y="318" width="168" height="12" rx="6"/>
+            <polygon class="hg__frame" points="38,44 182,44 110,180"/>
+            <polygon class="hg__frame" points="38,316 182,316 110,180"/>
+            <rect class="hg__stream" x="107" y="182" width="6" height="126" data-hg-stream/>
+            <g clip-path="url(#hg-top)"><rect class="hg__sand-top" x="38" y="44" width="144" height="136" data-hg-sand-top/></g>
+            <g clip-path="url(#hg-bot)"><rect class="hg__sand-bot" x="38" y="180" width="144" height="136" data-hg-sand-bot/></g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════ ECONOMY (product) ════════════════ -->
+    <section class="economy section section--cream" id="economy" aria-labelledby="eco-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">제품 · 복귀 + 코인</p>
+          <h2 class="section__title" id="eco-title">제때 돌아오면,<br />코인이 쌓여요.</h2>
+          <p class="section__lead">경쟁도, 줄세우기도 아니에요. 약속한 쉬는 시간을 지키고 제때 돌아온 ‘나의 리듬’을 칭찬하는 따뜻한 보상이에요.</p>
+        </div>
+
+        <div class="economy__layout">
+          <figure class="economy__phone reveal">
+            <picture>
+              <source srcset="assets/img/service.webp" type="image/webp" />
+              <img src="assets/img/service-1000.png" width="1000" height="1000" loading="lazy" decoding="async"
+                   alt="다시 앱의 쉬는 시간 화면 — Break time remaining 12:00, 노란 모래가 아래로 빠지는 모습, Make it count" />
+            </picture>
+          </figure>
+          <div class="economy__steps economy__steps--stack" data-stagger>
+            <div class="step reveal">
+              <span class="step__n tnum">1</span>
+              <h3>쉬는시간 시작</h3>
+              <p>쉬기로 한 순간, 모래시계가 켜져요. 버튼 부담 없이, 그냥 시작.</p>
+            </div>
+            <div class="step reveal">
+              <span class="step__n tnum">2</span>
+              <h3>모래가 빠지는 걸 봐요</h3>
+              <p>보이지 않던 10분이 눈앞에서 줄어들어요. 막힘이 없으니 마음도 편해요.</p>
+            </div>
+            <div class="step reveal">
+              <span class="step__n tnum">3</span>
+              <h3>제때 복귀 → 코인</h3>
+              <p>약속한 끝에 잘 돌아오면 코인이 적립돼요. “잘 돌아왔어요.”</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="economy__reward reveal">
+          <span class="coin" data-coin aria-hidden="true">C</span>
+          <p>모인 코인은 <strong>프로필 꾸미기 → 친구와 가벼운 내기 → 제휴 실물(커피 등)</strong>로 이어져요. 리듬을 지킨 사람이 자연스럽게 보상받는 작은 경제예요.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════ PRINCIPLES ════════════════ -->
+    <section class="principles section" id="principles" aria-labelledby="pr-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">설계 원칙 · 리듬 not 감시</p>
+          <h2 class="section__title" id="pr-title">다시가 지키는 5가지</h2>
+          <p class="section__lead">아무리 재미있어도, 이 원칙을 어기는 기능은 넣지 않아요. 감시가 아니라 리듬, 죄책감이 아니라 복귀예요.</p>
+        </div>
+
+        <div class="principles__list" data-stagger>
+          <div class="principle reveal">
+            <span class="principle__n tnum">01</span>
+            <div><p class="principle__title">차단하지 않아요</p><p class="principle__desc">화면을 잠그거나 막지 않아요. 돌아올 다리를 미리 놓아둘 뿐이에요.</p></div>
+          </div>
+          <div class="principle reveal">
+            <span class="principle__n tnum">02</span>
+            <div><p class="principle__title">잔소리하지 않아요</p><p class="principle__desc">채찍 대신 보상으로, 부드럽게 같은 행동을 유도해요.</p></div>
+          </div>
+          <div class="principle reveal">
+            <span class="principle__n tnum">03</span>
+            <div><p class="principle__title">감시가 아니라 리듬이에요</p><p class="principle__desc">타인과의 비교가 아니라, ‘나의 리듬을 지켰는가’가 기준이에요.</p></div>
+          </div>
+          <div class="principle reveal">
+            <span class="principle__n tnum">04</span>
+            <div><p class="principle__title">보이지 않던 걸 보이게 해요</p><p class="principle__desc">머릿속에서만 흐르던 쉬는시간을 모래시계로 꺼내 놓아요.</p></div>
+          </div>
+          <div class="principle reveal">
+            <span class="principle__n tnum">05</span>
+            <div><p class="principle__title">돌아온 당신을 칭찬해요</p><p class="principle__desc">잠시 쉰 자신을 미워하지 않도록, 복귀의 순간을 가장 가볍게 만들어요.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════ UVP — 축의 전환 ════════════════ -->
+    <section class="uvp section" id="uvp" aria-labelledby="uvp-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">고유가치 · 축의 전환</p>
+          <h2 class="section__title" id="uvp-title">모두가 ‘공부축’을 볼 때,<br />우리는 <em>‘휴식축’</em>을 봐요.</h2>
+          <p class="section__lead">시중의 모든 학습 앱은 ‘얼마나 공부했나’를 관리해요. 우리는 기준 축을 ‘어떻게 다시 돌아오게 할까’로 옮겼어요. 이 축의 전환이 우리만의 자리예요.</p>
+        </div>
+
+        <div class="axis reveal">
+          <span class="axis__chip is-old">공부축 — 얼마나 했나</span>
+          <svg class="axis__arrow" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          <span class="axis__chip is-new">휴식축 — 어떻게 돌아오나</span>
+        </div>
+
+        <div class="reference reveal">
+          <p class="reference__eyebrow">레퍼런스 · 알라미(딜라이트룸)</p>
+          <h3 class="reference__title">축을 바꾼 습관 앱은, 세계로 갔어요.</h3>
+          <p class="reference__desc">알람 앱 알라미는 ‘기상’을 시간축(몇 시에 울릴까)에서 행동축(어떤 행동을 해야 꺼질까)으로 옮겨 새롭게 풀었어요. 그 결과—</p>
+          <div class="stats">
+            <div class="stat"><p class="stat__num">1<small>억</small></p><p class="stat__label">누적 다운로드 (100개국+ 앱 1위)</p></div>
+            <div class="stat"><p class="stat__num">700<small>만</small></p><p class="stat__label">월간 활성 사용자(MAU)</p></div>
+            <div class="stat"><p class="stat__num">460<small>억</small></p><p class="stat__label">2025년 매출 (영업이익률 40%+)</p></div>
+            <div class="stat"><p class="stat__num">13<small>년</small></p><p class="stat__label">외부 투자 없이 부트스트래핑 성장</p></div>
+          </div>
+          <p class="reference__foot">알라미가 ‘기상의 순간’을 잡았다면, 다시는 <span class="u-mark">‘복귀의 순간’</span>을 잡아요.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════ JOURNEY — 검증 ════════════════ -->
+    <section class="journey-sec section section--cream" id="journey" aria-labelledby="journey-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">우리의 여정 · 검증</p>
+          <h2 class="section__title" id="journey-title">머리가 아니라 발로,<br />한 바퀴를 완주했어요.</h2>
+          <p class="section__lead">만들기 전에 만났고, 만든 뒤에 측정했고, 틀린 곳에서 멈추지 않았어요. 두 번의 제품 사이클로 진짜 문제까지 내려갔어요.</p>
+        </div>
+
+        <div class="journey journey--cream">
+          <div class="phase reveal">
+            <p class="phase__label"><span class="dot"></span>1차 사이클</p>
+            <p class="phase__name">포커스타임 <small>1:1 화상 매칭 자습</small></p>
+            <p class="phase__desc">관리형 독서실의 감독 효과(호손·바디더블링)를 1:1로 재현해, 실제 제품을 배포·운영했어요.</p>
+            <div class="phase__results">
+              <p class="result good"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>집중도 개선은 정량 데이터로 확인</p>
+              <p class="result limit"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg>리텐션이 낮고, 재방문 간격이 김</p>
+            </div>
+          </div>
+
+          <div class="journey__arrow" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </div>
+
+          <div class="phase is-current reveal">
+            <p class="phase__label"><span class="dot"></span>2차 사이클 · 현재</p>
+            <p class="phase__name">다시(Dasi) <small>쉬는시간 버티컬 앱</small></p>
+            <p class="phase__desc">실패 데이터가 가리킨 진짜 문제 — ‘휴식 → 복귀 간극’으로 내려갔어요. 지금은 가장 효과적인 솔루션을 검증 중이에요.</p>
+            <div class="phase__results">
+              <p class="result good"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>현장 관찰로 ‘복귀 간극’을 재검증</p>
+              <p class="result good"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>코코네스쿨 팀과 솔루션 효과성 검증</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="journey__stats stats" data-stagger>
+          <div class="stat reveal"><p class="stat__num">50<small>명</small></p><p class="stat__label">고등학생 대면 인터뷰 (학원 상권, 1인 20~30분)</p></div>
+          <div class="stat reveal"><p class="stat__num">80<small>%</small></p><p class="stat__label">약속한 쉬는 시간을 10~20분 초과 (현장 관찰)</p></div>
+          <div class="stat reveal"><p class="stat__num">2<small>사이클</small></p><p class="stat__label">검증 → 실패 인정 → 재정의를 발로 완주</p></div>
+        </div>
+
+        <p class="journey__line reveal">포커스타임이 ‘함께하면 집중이 오른다’를 증명했고, 리텐션 데이터가 더 깊은 문제를 가리켰어요. 그래서 우리는 다시를 만들어요.</p>
+      </div>
+    </section>
+
+    <!-- ════════════════ MISSION / VISION ════════════════ -->
+    <section class="mission section section--dark" id="mission" aria-labelledby="mission-title">
+      <div class="container">
+        <p class="eyebrow reveal">미션 &amp; 비전</p>
+        <p class="mission__vision reveal" id="mission-title">사람들이 하려던 일을 끝까지 해내고, 그 완수로 <span class="u-mark">성장하는 아름다운 세상</span>.</p>
+        <div class="mission__grid">
+          <div class="mission__item reveal">
+            <h3>MISSION — 미션</h3>
+            <p>무언가를 끝까지 해내려는 사람의 앞을 가로막는 <b>‘집중을 흐트러뜨리는 방해 요인’을 제거</b>해요.</p>
+          </div>
+          <div class="mission__item reveal">
+            <h3>OUR VALUE — 우리가 파는 가치</h3>
+            <p>복귀 간극에 개입해, <b>자기혐오로 가기 전에 사람을 다시 책상으로</b> 데려와요. 이것이 우리가 파는 진짜 가치예요.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════ TEAM + Why Us ════════════════ -->
+    <section class="team section" id="team" aria-labelledby="team-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">팀 theOne · Why Us</p>
+          <h2 class="section__title" id="team-title">왜 우리가 이 문제에<br />가장 적합할까요</h2>
+          <p class="team__manifesto reveal">이 문제를 <b>그 누구보다 깊이 공감하고, 가장 해결하고 싶어 하는 사람</b>이 바로 우리이기 때문이에요. 쉬는 시간을 정해두고도 복귀하지 못해 자기혐오에 빠지는 그 악순환을, 우리가 직접 겪었거든요. 그래서 이 문제는 사업 아이템이기 이전에 우리 삶의 문제예요.</p>
+        </div>
+
+        <div class="team__grid" data-stagger>
+          <div class="member reveal">
+            <div class="slot member__photo" role="img" aria-label="김범수 사진 영역"><span class="member__mono">범수</span></div>
+            <p class="member__name">김범수</p>
+            <p class="member__role">대표 · Founder</p>
+          </div>
+          <div class="member reveal">
+            <div class="slot member__photo" role="img" aria-label="송채우 사진 영역"><span class="member__mono">채우</span></div>
+            <p class="member__name">송채우</p>
+            <p class="member__role">팀 theOne</p>
+          </div>
+          <div class="member reveal">
+            <div class="slot member__photo" role="img" aria-label="신승민 사진 영역"><span class="member__mono">승민</span></div>
+            <p class="member__name">신승민</p>
+            <p class="member__role">팀 theOne</p>
+          </div>
+        </div>
+        <span class="team__badge reveal"><b>프라이머 배치 29기</b> · 에듀테크 · 생산성</span>
+      </div>
+    </section>
+
+    <!-- ════════════════ FINAL CTA ════════════════ -->
+    <section class="final section" id="join" aria-labelledby="final-title">
+      <div class="container container--narrow final__inner">
+        <p class="eyebrow reveal">함께하기</p>
+        <h2 class="final__title reveal" id="final-title">다시는 지금도<br />만들어지고 있어요.</h2>
+        <p class="final__lead reveal">출시 소식, 베타 모집, 함께할 동료 이야기 — theOne의 다음 소식을 가장 먼저 받아보세요.</p>
+
+        <div class="reveal">
+          <!-- SIGNUP (final) -->
+          <div class="signup-wrap" data-signup-wrap>
+            <form class="signup" data-signup data-source="final" novalidate>
+              <div class="signup__row">
+                <input class="signup__input" type="email" name="email" inputmode="email"
+                       autocomplete="email" placeholder="이메일 주소" required aria-label="이메일 주소" />
+                <input class="signup__hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+                <button class="btn btn--primary signup__submit" type="submit">
+                  <span class="btn__label">소식 받기</span>
+                  <span class="btn__spinner" aria-hidden="true"></span>
+                </button>
+              </div>
+              <div class="signup__consents">
+                <label class="check">
+                  <input type="checkbox" name="consentRequired" required />
+                  <span><strong>[필수]</strong> 개인정보 수집·이용에 동의합니다</span>
+                </label>
+                <details class="consent-detail">
+                  <summary>수집 항목 자세히 보기</summary>
+                  <p>수집 항목: 이메일 주소 · 목적: 다시(Dasi) 출시·업데이트 소식 안내 · 보유·이용 기간: 정식 출시 후 6개월까지(또는 동의 철회 시 지체 없이 파기). 동의를 거부하실 수 있으며, 거부 시 소식을 받으실 수 없습니다.</p>
+                </details>
+                <label class="check">
+                  <input type="checkbox" name="consentMarketing" />
+                  <span><strong>[선택]</strong> 이벤트·베타 모집 등 마케팅 정보도 받을게요</span>
+                </label>
+              </div>
+              <p class="signup__reassure">출시되면 가장 먼저 알려드릴게요. 스팸은 보내지 않아요.</p>
+              <p class="signup__status" role="status" aria-live="polite"></p>
+            </form>
+            <div class="signup-success" role="status">
+              <div class="signup-success__check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+              </div>
+              <p class="signup-success__title">고마워요!</p>
+              <p class="signup-success__desc">다시의 소식을 theOne이 가장 먼저 전해드릴게요.</p>
+              <button class="btn btn--ghost" type="button" data-share>친구에게 알려주기</button>
+            </div>
+          </div>
+        </div>
+
+        <p class="trust final__trust reveal" data-counter>
+          <span class="trust__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="trust__text">다시의 소식을 받아보세요</span>
+        </p>
+        <p class="final__contact reveal">파트너·투자·제휴 문의는 <a href="mailto:the.0ne021111@gmail.com">the.0ne021111@gmail.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ════════════════ FOOTER ════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <a class="wordmark" href="#top">다시<span>Dasi</span></a>
+          <p class="footer__tagline">공부 시간이 아니라 쉬는 시간을 관리해, 흐트러진 집중을 다시 돌아오게 합니다. 팀 theOne.</p>
+        </div>
+        <nav class="footer__links" aria-label="푸터 링크">
+          <a href="#privacy">개인정보처리방침</a>
+          <a href="#terms">이용약관</a>
+          <a href="mailto:the.0ne021111@gmail.com">문의하기</a>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <span>팀 theOne · 김범수 · 송채우 · 신승민 · 프라이머 배치 29기</span>
+        <span>© 2026 theOne. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ════════════════ Vendor (CDN, pinned) ════════════════ -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
